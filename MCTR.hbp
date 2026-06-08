@@ -1,0 +1,13 @@
+-oMCTR
+
+-workdir=./obj
+
+src/mctr.prg
+src/dbfutils.prg
+src/relatorio.prg
+src/sacados.prg
+src/incluir_titulos.prg
+src/consultar_titulos.prg
+src/baixar_titulo.prg
+src/utils.prg
+src/seed.prg
